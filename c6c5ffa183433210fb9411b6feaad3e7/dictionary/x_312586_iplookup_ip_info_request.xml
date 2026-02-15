@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="f68f580e834bb210fb9411b6feaad303" label="IP Info Request" max_length="40" name="x_312586_iplookup_ip_info_request" type="collection">
+        <element label="IP Address" max_length="40" name="ip_address" type="ip_addr"/>
+        <element label="Country Code" max_length="50" name="country_code" type="string"/>
+    </element>
+</database>
